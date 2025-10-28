@@ -9,7 +9,7 @@ const Navbar = () => {
     return (
         <nav className="bg-[#f85606] text-white font-sans ">
             {/*  Top Menu */}
-            <div className="max-w-6xl mx-auto px-4 py-1 text-xs flex justify-end gap-5">
+            <div className="max-w-7xl mx-auto px-4 py-1 text-xs flex justify-end gap-5">
                 <a href="#" className="hover:underline">SAVE MORE ON APP</a>
                 <a href="#" className="hover:underline">BECOME A SELLER</a>
                 <a href="#" className="hover:underline">HELP & SUPPORT</a>
